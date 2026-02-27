@@ -1,0 +1,603 @@
+<!DOCTYPE html>
+<html lang="vi">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Thinh | Professional Editor</title>
+    <meta name="description"
+        content="Portfolio chuyên nghiệp của Thinh - Video Editor & Content Creator. Chuyên dựng phim, quảng cáo, social media content với phong cách sáng tạo và chuyên nghiệp." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800;900&display=swap&subset=vietnamese"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <!-- ─── CURSOR ─── -->
+    <div class="cursor" id="cursor"></div>
+    <div class="cursor-follower" id="cursorFollower"></div>
+
+    <!-- ─── NAV ─── -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-logo">
+            <span class="logo-text">T<span class="accent">.</span></span>
+        </div>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="nav-link active">Trang Chủ</a></li>
+            <li><a href="#about" class="nav-link">Về Tôi</a></li>
+            <li><a href="#services" class="nav-link">Dịch Vụ</a></li>
+            <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+            <li><a href="#skills" class="nav-link">Kỹ Năng</a></li>
+            <li><a href="#contact" class="nav-link">Liên Hệ</a></li>
+        </ul>
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!-- ─── HERO ─── -->
+    <section class="hero" id="home">
+        <div class="hero-bg">
+            <img src="hero_bg.png" alt="Editor workspace" class="hero-bg-img" />
+            <div class="hero-overlay"></div>
+            <div class="noise-overlay"></div>
+        </div>
+
+        <!-- Floating particles -->
+        <div class="particles" id="particles"></div>
+
+        <div class="hero-content">
+            <div class="hero-badge">
+                <span class="badge-dot"></span>
+                Available for work
+            </div>
+            <h1 class="hero-title">
+                <span class="title-line">Xin chào, tôi là</span>
+                <span class="title-name">Thinh<span class="accent">.</span></span>
+            </h1>
+            <p class="hero-subtitle">
+                <span class="typing-text" id="typingText"></span>
+                <span class="cursor-blink">|</span>
+            </p>
+            <p class="hero-desc">
+                Chuyên dựng phim thương mại, nội dung mạng xã hội & quảng cáo sáng tạo<br />
+                với phong cách hiện đại và chuyên nghiệp.
+            </p>
+            <div class="hero-cta">
+                <a href="#portfolio" class="btn btn-primary" id="cta-portfolio">
+                    <span>Xem Portfolio</span>
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M5 12h14M12 5l7 7-7 7" />
+                    </svg>
+                </a>
+                <a href="#contact" class="btn btn-outline" id="cta-contact">Liên Hệ Ngay</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat-item">
+                    <span class="stat-number" data-target="150">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Dự Án</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="5">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Năm Kinh Nghiệm</span>
+                </div>
+                <div class="stat-divider"></div>
+                <div class="stat-item">
+                    <span class="stat-number" data-target="50">0</span><span class="stat-suffix">+</span>
+                    <span class="stat-label">Khách Hàng</span>
+                </div>
+            </div>
+        </div>
+
+        <div class="scroll-indicator">
+            <div class="scroll-line"></div>
+            <span>Cuộn xuống</span>
+        </div>
+    </section>
+
+    <!-- ─── ABOUT ─── -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-visual" data-aos="fade-right">
+                    <div class="about-img-wrapper">
+                        <div class="about-img-glow"></div>
+                        <div class="about-img-frame">
+                            <div class="about-avatar-placeholder">
+                                <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                    <circle cx="100" cy="80" r="45" fill="url(#avatarGrad)" />
+                                    <ellipse cx="100" cy="170" rx="70" ry="40" fill="url(#avatarGrad)" />
+                                    <defs>
+                                        <linearGradient id="avatarGrad" x1="0" y1="0" x2="200" y2="200">
+                                            <stop offset="0%" stop-color="#a855f7" />
+                                            <stop offset="100%" stop-color="#06b6d4" />
+                                        </linearGradient>
+                                    </defs>
+                                </svg>
+                                <span>Thêm ảnh của bạn</span>
+                            </div>
+                        </div>
+                        <div class="about-badge-float">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <polygon
+                                    points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" />
+                            </svg>
+                            <span>Pro Editor</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="about-content" data-aos="fade-left">
+                    <div class="section-label">Về Tôi</div>
+                    <h2 class="section-title">Biến ý tưởng thành<br /><span class="gradient-text">những thước phim đỉnh
+                            cao</span></h2>
+                    <p class="about-text">
+                        Tôi là một <strong>Video Editor chuyên nghiệp</strong> với hơn 5 năm kinh nghiệm trong ngành
+                        sáng tạo nội dung số. Đam mê nghệ thuật kể chuyện qua hình ảnh giúp tôi tạo ra những sản phẩm
+                        vừa đẹp mắt vừa truyền tải thông điệp mạnh mẽ.
+                    </p>
+                    <p class="about-text">
+                        Tôi đã hợp tác với nhiều thương hiệu lớn, agencies và content creators để sản xuất nội dung chất
+                        lượng cao từ video quảng cáo, phim ngắn, đến nội dung mạng xã hội viral.
+                    </p>
+                    <div class="about-highlights">
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Chuyên nghiệp, đúng deadline</span>
+                        </div>
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Phong cách sáng tạo, độc đáo</span>
+                        </div>
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Hỗ trợ revision không giới hạn</span>
+                        </div>
+                        <div class="highlight-item">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                                <polyline points="22 4 12 14.01 9 11.01" />
+                            </svg>
+                            <span>Xuất file theo yêu cầu của client</span>
+                        </div>
+                    </div>
+                    <a href="#contact" class="btn btn-primary" id="about-cta">
+                        <span>Làm việc với tôi</span>
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── SERVICES ─── -->
+    <section class="services section" id="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">Dịch Vụ</div>
+                <h2 class="section-title">Tôi có thể làm gì<br /><span class="gradient-text">cho bạn?</span></h2>
+            </div>
+            <div class="services-grid">
+
+                <div class="service-card" data-aos="fade-up" data-delay="0">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="2" y="2" width="20" height="20" rx="3" />
+                            <path d="m10 8 6 4-6 4V8z" />
+                        </svg>
+                    </div>
+                    <h3>Video Quảng Cáo</h3>
+                    <p>Dựng video TVC, quảng cáo digital cho thương hiệu với phong cách hiện đại, thu hút.</p>
+                    <div class="service-tag">thương mại</div>
+                </div>
+
+                <div class="service-card featured" data-aos="fade-up" data-delay="100">
+                    <div class="service-badge">Phổ biến nhất</div>
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M15 10l4.553-2.069A1 1 0 0 1 21 8.87v6.26a1 1 0 0 1-1.447.9L15 14" />
+                            <rect x="3" y="6" width="12" height="12" rx="2" />
+                        </svg>
+                    </div>
+                    <h3>Social Media Content</h3>
+                    <p>Tạo nội dung video viral cho TikTok, Instagram Reels, YouTube Shorts với trend mới nhất.</p>
+                    <div class="service-tag">social media</div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-delay="200">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <circle cx="12" cy="12" r="3" />
+                            <path
+                                d="M12 1v4M12 19v4M4.22 4.22l2.83 2.83M16.95 16.95l2.83 2.83M1 12h4M19 12h4M4.22 19.78l2.83-2.83M16.95 7.05l2.83-2.83" />
+                        </svg>
+                    </div>
+                    <h3>Color Grading</h3>
+                    <p>Chỉnh màu chuyên nghiệp với LUT, DaVinci Resolve để phim có phong cách điện ảnh đẳng cấp.</p>
+                    <div class="service-tag">post-production</div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-delay="300">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                            <path d="M2 17l10 5 10-5" />
+                            <path d="M2 12l10 5 10-5" />
+                        </svg>
+                    </div>
+                    <h3>Motion Graphics</h3>
+                    <p>Thiết kế animation, intro, lower thirds và hiệu ứng đồ họa chuyển động ấn tượng.</p>
+                    <div class="service-tag">animation</div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-delay="400">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M9 18V5l12-2v13" />
+                            <circle cx="6" cy="18" r="3" />
+                            <circle cx="18" cy="16" r="3" />
+                        </svg>
+                    </div>
+                    <h3>Video Podcast & Vlog</h3>
+                    <p>Dựng phim tài liệu, podcast video, vlog chuyên nghiệp với âm thanh sạch và hình ảnh mượt mà.</p>
+                    <div class="service-tag">storytelling</div>
+                </div>
+
+                <div class="service-card" data-aos="fade-up" data-delay="500">
+                    <div class="service-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <rect x="3" y="3" width="18" height="18" rx="2" />
+                            <path d="M3 9h18M9 21V9" />
+                        </svg>
+                    </div>
+                    <h3>Event Highlight</h3>
+                    <p>Quay dựng video highlight sự kiện, hội nghị, tiệc cưới với phong cách sang trọng, cảm xúc.</p>
+                    <div class="service-tag">event</div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── PORTFOLIO ─── -->
+    <section class="portfolio section" id="portfolio">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">Portfolio</div>
+                <h2 class="section-title">Những dự án<br /><span class="gradient-text">tiêu biểu</span></h2>
+            </div>
+            <div class="portfolio-filter" data-aos="fade-up">
+                <button class="filter-btn active" data-filter="all">Tất cả</button>
+                <button class="filter-btn" data-filter="commercial">Quảng cáo</button>
+                <button class="filter-btn" data-filter="social">Social Media</button>
+                <button class="filter-btn" data-filter="film">Phim ngắn</button>
+            </div>
+            <!-- Portfolio tự động tạo từ file portfolio-data.js -->
+            <div class="portfolio-grid" id="portfolioGrid"></div>
+        </div>
+    </section>
+
+    <!-- ─── VIDEO LIGHTBOX MODAL ─── -->
+    <div class="video-lightbox" id="videoLightbox">
+        <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+        <div class="lightbox-content">
+            <button class="lightbox-close" id="lightboxClose" aria-label="Đóng">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M18 6L6 18M6 6l12 12" />
+                </svg>
+            </button>
+            <div class="lightbox-video-wrapper">
+                <iframe id="lightboxIframe" src="" frameborder="0" allow="autoplay; encrypted-media"
+                    allowfullscreen></iframe>
+            </div>
+        </div>
+    </div>
+
+    <!-- ─── SKILLS ─── -->
+    <section class="skills section" id="skills">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">Kỹ Năng</div>
+                <h2 class="section-title">Công cụ &<br /><span class="gradient-text">công nghệ</span></h2>
+            </div>
+            <div class="skills-layout">
+                <div class="skills-bars" data-aos="fade-right">
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Adobe Premiere Pro</span>
+                            <span class="skill-pct">95%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="95"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">DaVinci Resolve</span>
+                            <span class="skill-pct">90%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="90"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Adobe After Effects</span>
+                            <span class="skill-pct">85%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Final Cut Pro</span>
+                            <span class="skill-pct">80%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Adobe Audition</span>
+                            <span class="skill-pct">75%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill-header">
+                            <span class="skill-name">Cinema 4D</span>
+                            <span class="skill-pct">65%</span>
+                        </div>
+                        <div class="skill-bar">
+                            <div class="skill-fill" data-width="65"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="skills-tags" data-aos="fade-left">
+                    <h3 class="skills-tag-title">Chuyên Môn</h3>
+                    <div class="tag-cloud">
+                        <span class="tag">Video Editing</span>
+                        <span class="tag accent">Color Grading</span>
+                        <span class="tag">Motion Graphics</span>
+                        <span class="tag">Sound Design</span>
+                        <span class="tag accent">VFX</span>
+                        <span class="tag">Storytelling</span>
+                        <span class="tag">Thumbnail Design</span>
+                        <span class="tag accent">LUT Creation</span>
+                        <span class="tag">Subtitle & CC</span>
+                        <span class="tag">4K Workflow</span>
+                        <span class="tag accent">Social Media</span>
+                        <span class="tag">YouTube SEO</span>
+                    </div>
+                    <div class="tools-section">
+                        <h3 class="skills-tag-title" style="margin-top: 2rem;">Phần Mềm</h3>
+                        <div class="tools-grid">
+                            <div class="tool-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <rect x="2" y="3" width="20" height="14" rx="2" />
+                                    <path d="M8 21h8M12 17v4" />
+                                </svg>
+                                Premiere Pro
+                            </div>
+                            <div class="tool-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <circle cx="12" cy="12" r="10" />
+                                    <path d="M12 8v4l3 3" />
+                                </svg>
+                                After Effects
+                            </div>
+                            <div class="tool-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 2L2 7l10 5 10-5-10-5z" />
+                                    <path d="M2 17l10 5 10-5" />
+                                    <path d="M2 12l10 5 10-5" />
+                                </svg>
+                                DaVinci
+                            </div>
+                            <div class="tool-badge">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M9 18V5l12-2v13" />
+                                    <circle cx="6" cy="18" r="3" />
+                                    <circle cx="18" cy="16" r="3" />
+                                </svg>
+                                Audition
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── TESTIMONIALS ─── -->
+    <section class="testimonials section" id="testimonials">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <div class="section-label">Đánh Giá</div>
+                <h2 class="section-title">Khách hàng<br /><span class="gradient-text">nói gì về tôi?</span></h2>
+            </div>
+            <div class="testimonials-carousel" data-aos="fade-up">
+                <div class="testimonial-track" id="testimonialTrack">
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Thinh đã giúp kênh YouTube của chúng tôi tăng từ 10K lên 100K
+                            subscribers chỉ trong 6 tháng. Phong cách edit độc đáo, chuyên nghiệp và luôn đúng
+                            deadline!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar author-a">A</div>
+                            <div>
+                                <div class="author-name">Anh Minh</div>
+                                <div class="author-role">YouTube Creator</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"TVC quảng cáo do Thinh dựng đã giúp doanh số của chúng tôi tăng 40%
+                            trong tháng đầu tiên. Chất lượng hình ảnh và màu sắc cực kỳ ấn tượng!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar author-b">B</div>
+                            <div>
+                                <div class="author-name">Bảo Linh</div>
+                                <div class="author-role">Brand Manager</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="testimonial-card">
+                        <div class="stars">★★★★★</div>
+                        <p class="testimonial-text">"Đã hợp tác với Thinh cho nhiều dự án sự kiện. Anh ấy luôn hiểu ý
+                            tưởng nhanh chóng và tạo ra sản phẩm vượt kỳ vọng. Rất recommend!"</p>
+                        <div class="testimonial-author">
+                            <div class="author-avatar author-c">C</div>
+                            <div>
+                                <div class="author-name">Châu Phương</div>
+                                <div class="author-role">Event Organizer</div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="carousel-dots" id="carouselDots">
+                    <button class="dot active" data-index="0" aria-label="Slide 1"></button>
+                    <button class="dot" data-index="1" aria-label="Slide 2"></button>
+                    <button class="dot" data-index="2" aria-label="Slide 3"></button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── CONTACT ─── -->
+    <section class="contact section" id="contact">
+        <div class="container">
+            <div class="contact-grid">
+                <div class="contact-info" data-aos="fade-right">
+                    <div class="section-label">Liên Hệ</div>
+                    <h2 class="section-title">Hãy cùng tạo nên<br /><span class="gradient-text">điều tuyệt vời!</span>
+                    </h2>
+                    <p class="contact-desc">Bạn có dự án cần một editor chuyên nghiệp? Hãy liên hệ với tôi ngay hôm nay
+                        để trao đổi và nhận báo giá miễn phí.</p>
+                    <div class="contact-methods">
+                        <a href="mailto:thinh@email.com" class="contact-method" id="contact-email">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                                    <polyline points="22,6 12,13 2,6" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="method-label">Email</span>
+                                <span class="method-value">dothinh0611@email.com</span>
+                            </div>
+                        </a>
+                        <a href="tel:0898863459" class="contact-method" id="contact-phone">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path
+                                        d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07A19.5 19.5 0 0 1 4.69 13a19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 3.6 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="method-label">Điện thoại</span>
+                                <span class="method-value">0898863459</span>
+                            </div>
+                        </a>
+                        <a href="https://www.facebook.com/thinhdo.0611" target="_blank" class="contact-method"
+                            id="contact-fb">
+                            <div class="method-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                    <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                                </svg>
+                            </div>
+                            <div>
+                                <span class="method-label">Facebook</span>
+                                <span class="method-value">fb.com/thinhdo.0611</span>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-form-wrapper" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Họ và tên</label>
+                            <input type="text" id="name" name="name" placeholder="Nguyễn Văn A" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" placeholder="email@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Dịch vụ quan tâm</label>
+                            <select id="service" name="service">
+                                <option value="">Chọn dịch vụ...</option>
+                                <option value="commercial">Video Quảng Cáo</option>
+                                <option value="social">Social Media Content</option>
+                                <option value="color">Color Grading</option>
+                                <option value="motion">Motion Graphics</option>
+                                <option value="event">Event Highlight</option>
+                                <option value="other">Khác</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Mô tả dự án</label>
+                            <textarea id="message" name="message" rows="4"
+                                placeholder="Mô tả dự án của bạn..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+                            <span>Gửi Yêu Cầu</span>
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M22 2L11 13" />
+                                <path d="M22 2L15 22 11 13 2 9l20-7z" />
+                            </svg>
+                        </button>
+                    </form>
+                    <div class="form-success" id="formSuccess">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14" />
+                            <polyline points="22 4 12 14.01 9 11.01" />
+                        </svg>
+                        <h3>Gửi thành công!</h3>
+                        <p>Tôi sẽ phản hồi bạn trong vòng 24 giờ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ─── FOOTER ─── -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">T<span class="accent">.</span></div>
+                <p class="footer-text">Thinh · Professional Video Editor</p>
+                <p class="footer-copy">© 2026 Thinh. Tất cả quyền được bảo lưu.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="portfolio-data.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
